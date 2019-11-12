@@ -1,6 +1,10 @@
 Welcome to the maxlength wiki!
 
-## Code (api?) Usage
+## Webforms
+
+MaxLength works in combination with [Webform Validation](https://github.com/backdrop-contrib/webform_validation). Create a "maximum length" validator and MaxLength will automatically kick in.
+
+## Code/API Usage
 
 Whether when creating a form or when altering one, put both **#maxlength** and **#maxlength_js** properties on the elements you want to control.
 
